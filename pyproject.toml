@@ -31,7 +31,7 @@ classifiers = [
 ]
 dependencies = [
     # FastMCP 取官方 mcp SDK(mcp.server.fastmcp);钉稳定大版本(§7.1)。
-    "mcp>=1.2,<2",
+    "mcp>=1.2,<3",
     # SDK 未上 PyPI 期间改用 git 钉版(取消下一行注释、注掉上面这行):
     # "sylanne-core @ git+https://example.invalid/SylannEngine.git@v2.5.0",
     "sylanne-core>=2.5,<3",
